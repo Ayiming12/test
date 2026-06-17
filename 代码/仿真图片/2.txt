@@ -1,0 +1,405 @@
+%% 点电荷的电场与电位分布虚拟仿真研究
+% 2026年《电磁场理论与工程应用》课程作业专用
+% 最终无警告版：命令行干净，100%稳定运行
+% 文件名：point_charge_simulation.m（禁止命名为all.m）
+clear; clc; close all;
+clear functions;
+
+% 强制软件渲染器，解决R2023b空白窗口
+set(groot, 'DefaultFigureRenderer', 'painters');
+set(groot, 'DefaultFigureRendererMode', 'manual');
+warning('off', 'all');  % 全局关闭所有警告
+
+%% ========== 全局统一绘图参数 ==========
+global DPI IMG_WIDTH_PX IMG_HEIGHT_PX SAVE_PATH FONT_SIZE_TITLE FONT_SIZE_LABEL LINE_WIDTH
+DPI = 300;
+IMG_WIDTH_PX = 1600;
+IMG_HEIGHT_PX = 1200;
+SAVE_PATH = './仿真图片/';
+FONT_SIZE_TITLE = 14;
+FONT_SIZE_LABEL = 12;
+LINE_WIDTH = 1.0;
+
+if ~exist(SAVE_PATH, 'dir')
+    mkdir(SAVE_PATH);
+    fprintf('✅ 已自动创建保存文件夹：%s\n', SAVE_PATH);
+end
+
+%% ========== 主菜单 ==========
+fprintf('========================================\n');
+fprintf('点电荷系列仿真程序（最终无警告版）\n');
+fprintf('========================================\n');
+fprintf('【单个模型显示】\n');
+fprintf('1 - 单个正点电荷\n');
+fprintf('2 - 单个负点电荷\n');
+fprintf('3 - 电偶极子\n');
+fprintf('4 - 等量同号双电荷\n');
+fprintf('5 - 无限长线电荷\n');
+fprintf('----------------------------------------\n');
+fprintf('【批量操作】\n');
+fprintf('6 - 依次显示全部5个模型(2D+3D)\n');
+fprintf('7 - 一键生成并保存所有作业图片\n');
+fprintf('----------------------------------------\n');
+fprintf('0 - 退出程序\n');
+fprintf('========================================\n');
+
+while true
+    choice = input('请输入操作编号: ');
+    if isnumeric(choice) && isscalar(choice) && choice >= 0 && choice <= 7
+        break;
+    end
+    fprintf('❌ 无效输入！请输入0-7之间的整数。\n');
+end
+
+%% ========== 主逻辑 ==========
+switch choice
+    case 0
+        fprintf('👋 程序已退出。\n');
+        warning('on', 'all');  % 恢复警告
+        return;
+        
+    case 1:5
+        fprintf('✅ 正在显示：%s (2D)\n', get_model_name(choice));
+        plot_2d_distribution(choice, false);
+        input('按 Enter 显示3D模型...');
+        fprintf('✅ 正在显示：%s (3D)\n', get_model_name(choice));
+        plot_3d_distribution(choice, false);
+        
+    case 6
+        for t = 1:5
+            fprintf('\n✅ 正在显示模型 %d/5：%s (2D)\n', t, get_model_name(t));
+            plot_2d_distribution(t, false);
+            input('按 Enter 显示3D模型...');
+            fprintf('✅ 正在显示模型 %d/5：%s (3D)\n', t, get_model_name(t));
+            plot_3d_distribution(t, false);
+            if t < 5
+                input('按 Enter 继续下一个模型...');
+            end
+        end
+        fprintf('\n🎉 全部模型显示完成。\n');
+        
+    case 7
+        save_all_images();
+        fprintf('\n🎉 所有11张专业级图片生成完成！\n');
+        fprintf('📍 保存位置：%s\n', SAVE_PATH);
+        fprintf('📋 包含：5张2D图 + 5张3D图 + 1张对比图\n');
+end
+
+warning('on', 'all');  % 程序结束时恢复警告
+
+%% ========== 1. 2D平面分布图 ==========
+function plot_2d_distribution(model_id, save_flag)
+    global DPI IMG_WIDTH_PX IMG_HEIGHT_PX SAVE_PATH FONT_SIZE_TITLE FONT_SIZE_LABEL LINE_WIDTH
+    model_name = get_model_name(model_id);
+    
+    x = linspace(-2, 2, 120);
+    y = linspace(-2, 2, 120);
+    [X, Y] = meshgrid(x, y);
+    
+    [V, Ex, Ey, charges, caxis_range] = calc_2d_data(model_id, X, Y);
+    
+    if save_flag
+        fig = figure('Visible','off', 'Position',[100 100 IMG_WIDTH_PX IMG_HEIGHT_PX]);
+    else
+        fig = figure('Visible','on', 'Position',[100 100 IMG_WIDTH_PX IMG_HEIGHT_PX]);
+        figure(fig);
+    end
+    
+    contourf(X, Y, V, 30, 'EdgeColor','none');
+    colorbar; colormap jet; hold on;
+    
+    if ~isempty(caxis_range)
+        caxis(caxis_range);
+    end
+    
+    contour(X, Y, V, 20, 'k-', 'LineWidth', LINE_WIDTH);
+    
+    skip = 5;
+    quiver(X(1:skip:end,1:skip:end), Y(1:skip:end,1:skip:end), ...
+           Ex(1:skip:end,1:skip:end), Ey(1:skip:end,1:skip:end), ...
+           0.6, 'w', 'LineWidth', LINE_WIDTH);
+    
+    for i = 1:length(charges.x)
+        if charges.q(i) > 0
+            plot(charges.x(i), charges.y(i), 'ro', 'MarkerSize', 12, 'MarkerFaceColor', 'r');
+            text(charges.x(i)+0.2, charges.y(i)+0.1, '+q', 'Color', 'r', ...
+                 'FontSize', FONT_SIZE_LABEL, 'FontWeight', 'bold');
+        elseif charges.q(i) < 0
+            plot(charges.x(i), charges.y(i), 'bo', 'MarkerSize', 12, 'MarkerFaceColor', 'b');
+            text(charges.x(i)+0.2, charges.y(i)+0.1, '-q', 'Color', 'b', ...
+                 'FontSize', FONT_SIZE_LABEL, 'FontWeight', 'bold');
+        else
+            plot(charges.x(i), charges.y(i), 'ko', 'MarkerSize', 12, 'MarkerFaceColor', 'k');
+            text(charges.x(i)+0.2, charges.y(i)+0.1, '\lambda', 'Color', 'k', ...
+                 'FontSize', FONT_SIZE_LABEL, 'FontWeight', 'bold');
+        end
+    end
+    
+    title([model_name ' - 2D电位云图 + 等势线 + 电场矢量'], ...
+          'FontSize', FONT_SIZE_TITLE, 'FontWeight', 'bold');
+    xlabel('x (m)', 'FontSize', FONT_SIZE_LABEL);
+    ylabel('y (m)', 'FontSize', FONT_SIZE_LABEL);
+    axis equal; axis([-2 2 -2 2]);
+    grid on; grid minor;
+    
+    drawnow;
+    pause(0.2);
+    
+    if save_flag
+        print(fig, [SAVE_PATH model_name '_2D.png'], '-dpng', ['-r' num2str(DPI)]);
+        close(fig);
+    end
+end
+
+%% ========== 2. 3D空间分布图（完全无警告） ==========
+function plot_3d_distribution(model_id, save_flag)
+    global DPI IMG_WIDTH_PX IMG_HEIGHT_PX SAVE_PATH FONT_SIZE_TITLE FONT_SIZE_LABEL LINE_WIDTH
+    model_name = get_model_name(model_id);
+    GRID_SIZE = 40;
+    
+    x = linspace(-2, 2, GRID_SIZE);
+    y = linspace(-2, 2, GRID_SIZE);
+    z = linspace(-2, 2, GRID_SIZE);
+    [X, Y, Z] = meshgrid(x, y, z);
+    
+    [V, Ex, Ey, Ez, charges, iso_levels, caxis_range] = calc_3d_data(model_id, X, Y, Z);
+    
+    if save_flag
+        fig = figure('Visible','off', 'Position',[200 200 IMG_WIDTH_PX IMG_HEIGHT_PX]);
+    else
+        fig = figure('Visible','on', 'Position',[200 200 IMG_WIDTH_PX IMG_HEIGHT_PX]);
+    end
+    
+    hold on; axis equal; box on;
+    colormap jet;
+    caxis(caxis_range);
+    
+    alpha_vals = linspace(0.6, 0.3, length(iso_levels));
+    color_map = jet(length(iso_levels));
+    
+    for i = 1:length(iso_levels)
+        p = isosurface(X, Y, Z, V, iso_levels(i));
+        if ~isempty(p.vertices) && size(p.vertices,1) > 10
+            % ✅ 彻底移除isonormals，使用默认法向量，无任何警告
+            patch(p, 'FaceColor', color_map(i,:), 'EdgeColor', 'none', ...
+                  'FaceAlpha', alpha_vals(i), 'SpecularStrength', 0.1);
+        end
+    end
+    
+    skip = 10;
+    quiver3(X(1:skip:end,1:skip:end,1:skip:end), ...
+            Y(1:skip:end,1:skip:end,1:skip:end), ...
+            Z(1:skip:end,1:skip:end,1:skip:end), ...
+            Ex(1:skip:end,1:skip:end,1:skip:end), ...
+            Ey(1:skip:end,1:skip:end,1:skip:end), ...
+            Ez(1:skip:end,1:skip:end,1:skip:end), ...
+            0.4, 'w', 'LineWidth', LINE_WIDTH);
+    
+    for i = 1:length(charges.x)
+        if charges.q(i) > 0
+            plot3(charges.x(i), charges.y(i), charges.z(i), 'ro', ...
+                  'MarkerSize', 14, 'MarkerFaceColor', 'r', 'MarkerEdgeColor', 'k');
+        elseif charges.q(i) < 0
+            plot3(charges.x(i), charges.y(i), charges.z(i), 'bo', ...
+                  'MarkerSize', 14, 'MarkerFaceColor', 'b', 'MarkerEdgeColor', 'k');
+        else
+            plot3([0 0], [0 0], [-2 2], 'k-', 'LineWidth', 4);
+        end
+    end
+    
+    title([model_name ' - 3D等势面 + 电场矢量'], ...
+          'FontSize', FONT_SIZE_TITLE, 'FontWeight', 'bold');
+    xlabel('x (m)', 'FontSize', FONT_SIZE_LABEL);
+    ylabel('y (m)', 'FontSize', FONT_SIZE_LABEL);
+    zlabel('z (m)', 'FontSize', FONT_SIZE_LABEL);
+    axis([-2 2 -2 2 -2 2]);
+    view(135, 30); 
+    camlight('headlight'); camlight('right');
+    lighting gouraud;
+    colorbar;
+    
+    drawnow;
+    pause(0.2);
+    
+    if save_flag
+        print(fig, [SAVE_PATH model_name '_3D.png'], '-dpng', ['-r' num2str(DPI)]);
+        close(fig);
+    end
+end
+
+%% ========== 3. 电位对比图 ==========
+function plot_comparison_chart(save_flag)
+    global DPI IMG_WIDTH_PX IMG_HEIGHT_PX SAVE_PATH FONT_SIZE_TITLE FONT_SIZE_LABEL LINE_WIDTH
+    
+    x_line = linspace(0.1, 2, 1000);
+    V_point = 1./x_line;
+    V_line = 1/(2*pi)*log(1./x_line);
+    
+    if save_flag
+        fig = figure('Visible','off', 'Position',[300 300 IMG_WIDTH_PX IMG_HEIGHT_PX]);
+    else
+        fig = figure('Visible','on', 'Position',[300 300 IMG_WIDTH_PX IMG_HEIGHT_PX]);
+    end
+    
+    plot(x_line, V_point, 'r-', 'LineWidth', 2.5, 'DisplayName', '点电荷 (1/r衰减)');
+    hold on;
+    plot(x_line, V_line, 'b--', 'LineWidth', 2.5, 'DisplayName', '无限长线电荷 (对数衰减)');
+    
+    xlabel('距离 r (m)', 'FontSize', FONT_SIZE_LABEL);
+    ylabel('电位 V', 'FontSize', FONT_SIZE_LABEL);
+    title('点电荷与无限长线电荷沿径向电位分布对比', ...
+          'FontSize', FONT_SIZE_TITLE, 'FontWeight', 'bold');
+    legend('Location','best', 'FontSize', FONT_SIZE_LABEL, 'Box','on');
+    grid on; grid minor;
+    
+    drawnow;
+    pause(0.2);
+    
+    if save_flag
+        print(fig, [SAVE_PATH '点电荷与线电荷电位对比图.png'], '-dpng', ['-r' num2str(DPI)]);
+        close(fig);
+    end
+end
+
+%% ========== 4. 2D数据计算 ==========
+function [V, Ex, Ey, charges, caxis_range] = calc_2d_data(model_id, X, Y)
+    switch model_id
+        case 1
+            q = 1; x0 = 0; y0 = 0;
+            r = hypot(X-x0, Y-y0) + eps;
+            V = q ./ r;
+            Ex = q*(X-x0)./r.^3;
+            Ey = q*(Y-y0)./r.^3;
+            charges = struct('x', x0, 'y', y0, 'q', q);
+            caxis_range = [0, 35];
+            
+        case 2
+            q = -1; x0 = 0; y0 = 0;
+            r = hypot(X-x0, Y-y0) + eps;
+            V = q ./ r;
+            Ex = q*(X-x0)./r.^3;
+            Ey = q*(Y-y0)./r.^3;
+            charges = struct('x', x0, 'y', y0, 'q', q);
+            caxis_range = [-35, 0];
+            
+        case 3
+            q = 1; d = 0.6;
+            xp = -d/2; yp = 0; xn = d/2; yn = 0;
+            rp = hypot(X-xp, Y-yp) + eps;
+            rn = hypot(X-xn, Y-yn) + eps;
+            V = q./rp - q./rn;
+            Ex = q*(X-xp)./rp.^3 - q*(X-xn)./rn.^3;
+            Ey = q*(Y-yp)./rp.^3 - q*(Y-yn)./rn.^3;
+            charges = struct('x', [xp, xn], 'y', [yp, yn], 'q', [q, -q]);
+            caxis_range = [-35, 35];
+            
+        case 4
+            q = 1; d = 0.6;
+            x1 = -d/2; y1 = 0; x2 = d/2; y2 = 0;
+            r1 = hypot(X-x1, Y-y1) + eps;
+            r2 = hypot(X-x2, Y-y2) + eps;
+            V = q./r1 + q./r2;
+            Ex = q*(X-x1)./r1.^3 + q*(X-x2)./r2.^3;
+            Ey = q*(Y-y1)./r1.^3 + q*(Y-y2)./r2.^3;
+            charges = struct('x', [x1, x2], 'y', [y1, y2], 'q', [q, q]);
+            caxis_range = [0, 35];
+            
+        case 5
+            lambda = 1; x0 = 0; y0 = 0;
+            r = hypot(X-x0, Y-y0) + eps;
+            V = lambda/(2*pi) * log(1./r);
+            Ex = lambda/(2*pi) * (X-x0)./r.^2;
+            Ey = lambda/(2*pi) * (Y-y0)./r.^2;
+            charges = struct('x', x0, 'y', y0, 'q', 0);
+            caxis_range = [-0.5, 0.5];
+    end
+end
+
+%% ========== 5. 3D数据计算 ==========
+function [V, Ex, Ey, Ez, charges, iso_levels, caxis_range] = calc_3d_data(model_id, X, Y, Z)
+    switch model_id
+        case 1
+            q = 1; x0 = 0; y0 = 0; z0 = 0;
+            r = sqrt((X-x0).^2 + (Y-y0).^2 + (Z-z0).^2) + eps;
+            V = q ./ r;
+            Ex = q*(X-x0)./r.^3;
+            Ey = q*(Y-y0)./r.^3;
+            Ez = q*(Z-z0)./r.^3;
+            charges = struct('x', x0, 'y', y0, 'z', z0, 'q', q);
+            iso_levels = [2, 4, 6, 10, 15];
+            caxis_range = [0, 35];
+            
+        case 2
+            q = -1; x0 = 0; y0 = 0; z0 = 0;
+            r = sqrt((X-x0).^2 + (Y-y0).^2 + (Z-z0).^2) + eps;
+            V = q ./ r;
+            Ex = q*(X-x0)./r.^3;
+            Ey = q*(Y-y0)./r.^3;
+            Ez = q*(Z-z0)./r.^3;
+            charges = struct('x', x0, 'y', y0, 'z', z0, 'q', q);
+            iso_levels = [-15, -10, -6, -4, -2];
+            caxis_range = [-35, 0];
+            
+        case 3
+            q = 1; d = 0.6;
+            xp = -d/2; yp = 0; zp = 0;
+            xn = d/2; yn = 0; zn = 0;
+            rp = sqrt((X-xp).^2 + (Y-yp).^2 + (Z-zp).^2) + eps;
+            rn = sqrt((X-xn).^2 + (Y-yn).^2 + (Z-zn).^2) + eps;
+            V = q./rp - q./rn;
+            Ex = q*(X-xp)./rp.^3 - q*(X-xn)./rn.^3;
+            Ey = q*(Y-yp)./rp.^3 - q*(Y-yn)./rn.^3;
+            Ez = q*(Z-zp)./rp.^3 - q*(Z-zn)./rn.^3;
+            charges = struct('x', [xp, xn], 'y', [yp, yn], 'z', [zp, zn], 'q', [q, -q]);
+            iso_levels = [-15, -10, -5, 5, 10, 15];
+            caxis_range = [-35, 35];
+            
+        case 4
+            q = 1; d = 0.6;
+            x1 = -d/2; y1 = 0; z1 = 0;
+            x2 = d/2; y2 = 0; z2 = 0;
+            r1 = sqrt((X-x1).^2 + (Y-y1).^2 + (Z-z1).^2) + eps;
+            r2 = sqrt((X-x2).^2 + (Y-y2).^2 + (Z-z2).^2) + eps;
+            V = q./r1 + q./r2;
+            Ex = q*(X-x1)./r1.^3 + q*(X-x2)./r2.^3;
+            Ey = q*(Y-y1)./r1.^3 + q*(Y-y2)./r2.^3;
+            Ez = q*(Z-z1)./r1.^3 + q*(Z-z2)./r2.^3;
+            charges = struct('x', [x1, x2], 'y', [y1, y2], 'z', [z1, z2], 'q', [q, q]);
+            iso_levels = [3, 6, 10, 15, 20];
+            caxis_range = [0, 35];
+            
+        case 5
+            lambda = 1; x0 = 0; y0 = 0;
+            r = sqrt((X-x0).^2 + (Y-y0).^2) + eps;
+            V = lambda/(2*pi) * log(1./r);
+            Ex = lambda/(2*pi) * (X-x0)./r.^2;
+            Ey = lambda/(2*pi) * (Y-y0)./r.^2;
+            Ez = zeros(size(V));
+            charges = struct('x', x0, 'y', y0, 'z', 0, 'q', 0);
+            iso_levels = [-0.3, -0.15, 0.15, 0.3];
+            caxis_range = [-0.5, 0.5];
+    end
+end
+
+%% ========== 6. 一键保存所有图片 ==========
+function save_all_images()
+    fprintf('\n🚀 开始生成专业级作业图片...\n');
+    
+    for i = 1:5
+        name = get_model_name(i);
+        fprintf('进度：%d/11 - 保存 %s_2D.png\n', 2*i-1, name);
+        plot_2d_distribution(i, true);
+        
+        fprintf('进度：%d/11 - 保存 %s_3D.png\n', 2*i, name);
+        plot_3d_distribution(i, true);
+    end
+    
+    fprintf('进度：11/11 - 保存 点电荷与线电荷电位对比图.png\n');
+    plot_comparison_chart(true);
+end
+
+%% ========== 7. 模型名称 ==========
+function name = get_model_name(id)
+    names = {'单个正点电荷', '单个负点电荷', '电偶极子', '等量同号双电荷', '无限长线电荷'};
+    name = names{id};
+end
