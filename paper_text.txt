@@ -1,0 +1,170 @@
+等离子体活化水对新鲜苹果块储藏特性、品质属性、微观结构、质构特性和挥发性成分的影响
+Jiakang Liu1, Changjiang Ding1,2,3*, Jingli Lu4*, Wei Zuo1, Chuanqiang Che5, Zhiqing Song1,2,3, Chunxu Qin1,2,3 
+1 College of Electric Power, Inner Mongolia University of Technology, Hohhot 010080, China. 
+2 Inner Mongolia Key Laboratory of Intelligent control for Renewable Energy Power Systens, Hohhot 010080, China.
+3 Engineering Research Center of the Ministry of Education for Large Scale Energy Storage Technology, Hohhot 010080, China
+4 College of Science, Inner Mongolia University of Technology, Hohhot 010051, China.
+5 Inner Mongolia Electric Power Research Institute, Hohhot 010051, China.
+
+Corresponding author: College of Electric Power, Inner Mongolia University of Technology, Hohhot 010051, China.
+mail address: ding9713@163.com (Changjiang Ding), Tel.: + 8613848175305; lujingli2004@163.com (Jingli Lu), Tel.: + 8613848175325
+Acknowledgements
+The authors are grateful for the support provided by National Natural Science Foundations of China (Nos. 12365023, 52567018 and 12265021), Program for Young Talents of Science and Technology in Universities of Inner Mongolia Autonomous Region of China (No. NJYT23020), Natural Science Foundation of Inner Mongolia Autonomous Region of China (No. 2024LHMS05010).
+摘要：新鲜苹果在储存期间容易出现品质下劣变。本文旨在研究了不同活化时间（0、40、80、120min）制备的等离子体活化水（PAW）对苹果块储藏特性、品质属性、微观结构、质构特性和挥发性成分的影响。首先对PAW的理化性质进行表征，包括pH值、氧化还原电位、电导率、亚硝酸盐和过氧化氢含量。随后采用PAW对苹果块进行10 min处理，将其置于4°C条件下储存7天，系统分析贮存期间苹果块的各项品质指标变化。结果表明，延长活化时间显著降低pH值，同时显著提高氧化原电位、电导率、亚硝酸盐及过氧化氢含量。PAW处理能有效延缓苹果块的褐变进程和失重现象。活化时间80min的PAW（P80组）表现最优：在颜色稳定性、质构特性在颜色稳定性、质构特性持方面效果最佳，且总多酚和多糖的保留率最高。红外光谱显示，PAW处理未破坏核心功能基团，且P80组苹果块中有序蛋白质二级结构的比例显著增加。扫描电子显微镜观察结构表明，P80组的苹果块的细胞结构最为完整，细胞壁平滑且连续，未出现明显破损。挥发性化合物检测结果表明，挥发性化合物分析结果显示，PAW处理可显著调控苹果块中醛类、醇类、酮类等风味物质的组成与含量；其中P80组醛类种类最为丰富，特征性风味醛类含量维持在较高水平，醇类与酮类物质比例协调，有效保留了苹果的天然风味特征，避免了贮藏过程中的风味劣变与异味产生。综上所述，活化时间80min的PAW处理可有效延缓鲜切苹果块储藏期的品质劣变，维持其营养成分、微观结构与风味特征的完整性。本研究为鲜切果蔬的高效和绿色储藏提供了新的非热技术方案，具有良好的应用前景。
+关键词：等离子体活化水（PAW）；苹果；贮藏特性；品质属性；微观结构；质构特性；挥发性成分
+1.引言
+中国是苹果生产大国，产量约占全球苹果总产量的65%。主产区集中于陕西、甘肃、山东、山西、新疆等(Hong et al., 2022)。苹果富含多种微量元素和维生素等多种人体所需的营养成分(Oyenihi et al., 2022)，是公认的营养程度最高的健康水果之一。此外，其质地脆嫩、汁液丰盈、风味清甜，并兼具独特芳香，在全球范围内享有较高的消费认可度与市场接受度。
+随着消费者对于便捷、健康食品的需求日益提升，鲜切苹果凭借无需预处理、营养保留较好等特点，在商超、餐饮等领域的消费占比呈现持续增长态势。然而，鲜切苹果在切割之后，细胞壁破损、酶促反应加剧，极易出现褐变、质地软化及营养流失等现象，严重缩短货架期并降低商品品质(Yu et al., 2018)，寻找一种高效、安全、环保的保鲜方法，用于延缓鲜切苹果的品质劣变，延长其货架期并保持优良品质，已成为当前果蔬保鲜领域亟待解决的关键问题。
+目前，鲜切苹果的保鲜方法主要划分为物理保鲜、化学保鲜和生物保鲜三大类。物理保鲜方法（如冷藏、气调包装、热烫处理等）操作较为简便，其中冷藏是应用最为广泛的常规保鲜方式，可在一定程度上抑制微生物生长和酶的活性，但无法从根本上阻止鲜切苹果的褐变和营养流失，且长期冷藏易导致果肉冷害、质地发绵；气调包装通过对贮藏环境中的气体比例予以调节，能延缓氧化，但气体比例控制难度较大，不当的比例易引发果实厌氧呼吸，产生异味并加速品质劣变(Cozzolino et al., 2022)；热烫处理可有效灭活多酚氧化酶（PPO）和过氧化物酶（POD），抑制酶促褐变，但高温会破坏苹果中的热敏性营养成分，导致果肉软化、风味变差，影响产品感官品质(Kim et al., 2021)。化学保鲜方法（如添加抗坏血酸、柠檬酸、亚硫酸盐等抗氧化剂和防腐剂）保鲜效果显著、成本较低，但长期过量使用化学添加剂易产生残留，存在食品安全方面的隐患，且可能改变苹果的天然风味，难以满足消费者对绿色、健康食品的需求(L. Wu et al., 2022)。生物保鲜方法（如植物精油、益生菌涂层、壳聚糖涂膜等）具有安全、环保的优势，但存在保鲜效果有限、稳定性差、成本较高等问题，难以适应工业化大规模应用的需求(Hosseini & Jafari, 2020)。综上所述，现有鲜切苹果保鲜方法均存在不同程度的缺陷，开发一种新型高效、安全环保、成本可控的保鲜技术具有重要的现实意义和应用价值。
+等离子体活化水（PAW）作为一种新型非热加工保鲜技术，能最大程度保留鲜切果蔬的色泽、质地与营养成分；已在多种鲜切果蔬保鲜中展现出潜力，Perinban等人研究不同等离子体PAW活化时间对鲜切苹果酶活性、及理化品质的影响，研究结果表明PAW能在12天的冷藏储存期内有效维持鲜切苹果的品质(Perinban et al., 2022)。Song等人研究PAW对鲜切红玉芒果在贮藏期间的品质及生理生化变化的影响，研究结果表明经PAW处理鲜切芒果，能有效延缓其贮藏过程中色泽、失重率、硬度的下降(Song et al., 2025)；Zhang等人研究等离子体PAW对鲜切胡萝卜贮藏品质的调控机制及其抗氧化防御系统的激活作用，研究结果表明PAW处理能有效改善鲜切胡萝卜的采后品质(Zhang et al., 2025)。尽管现有研究已在部分领域开展了较为细致的探究，并取得了理想的研究成果，但关于活化水的理化特性，及其处理后物料在贮藏过程中的质构特性与挥发性成分含量等方面，相关研究报道仍较为匮乏。
+因此，本文利用不同活化时间制备的等离子活化水对鲜切苹果进行储藏实验研究，分析活化水性质及其苹果块储藏特性、品质属性、微观结构、质构特性和挥发性成分，为活化水在果蔬保鲜领域的拓展应用提供实验数据和理论基础。
+2.材料与方法
+2.1实验材料与仪器
+新鲜苹果从呼和浩特市内蒙古工业大学附近的生鲜超市购买,并根据成熟度、大小和重量的一致性进行挑选。购买后放入4℃的冰箱中进行保存。
+本实验所使用的仪器如下：高压电源（YD(JZ)-5KVA/50KV，武汉华特电力新技术有限公司，中国武汉）、控制器（KZX-1.5 KVA，武汉开开自动化控制设备有限公司，中国武汉）以及自制的针板电极系统。温湿度计（GJWS-A2，中国天津）、3nh分光光度计（3nh-nr60cp,中国深圳）、电子天平（BS124S，中国上海）、电导率计（DDS-307A，上海）、pH计（上海S210）。
+2.2.实验内容与方法
+2.2.1.等离子体活化水的制备与特性分析
+使用电流体动力系统和去离子水制备PAW。电流体动力系统主要由高压电源、电压控制器（YD（JZ），中国武汉）和多针板电极系统组成。高压电源能够输出交流电压，连接电压控制器，电压范围可调节为0至50kV。多针板电极系统中的上电极是一个多针电极，连接到高压电源。每根针的长度和直径分别为20mm和1mm，相邻两根针之间的距离为40mm。下电极为金属板，接地，面积为1000mm×450mm。多针针尖到金属板电极的距离为40mm将100mL去离子水加入玻璃培养皿后，然后放入电流体动力系统中进行放电等离子体激活处理。电源输出频率设定为50Hz，输出电压为25kV，工作气体为空气，放电等离子体激活时间分别为0min（对照组）、40min、80min、120min。pH值通过pH计（上海S210）测量，精度为0.01。使用了电导率计（DDS-307A，上海）测定电导率，精度为0.01μS/cm。使用氧化还原电位器测量了氧化还原电位，精度为0.01mV。吸收度通过超微量紫外可见分光光度计（美国NanoDrop™One）测量亚硝酸盐含量和过氧化氢含量(Li et al., 2025)。
+2.2.2实验方法
+将所购的新鲜苹果置于4℃的冷藏室中保存，筛选出无腐烂且成熟程度一致的果实作为实验样品。去除苹果果皮后，采用标准模具将新鲜苹果切成边长为2cm的正方体切块。采用4组不同活化时间的PAW进行处理，PAW采用25kV电压、4cm电极间隙的等离子体放电参数制备，分别将活化时间控制为0（对照组）、40、80、120min。将切好的鲜切苹果切块分别放入对应活化时间的PAW中，浸泡处理10min。经处理后的鲜切苹果块被放入恒温恒湿冰箱中进行保鲜实验，实验环境参数设定为：温度4℃，相对湿度35%RH。样本在上述恒温恒湿条件下保鲜7天，当保鲜周期结束后，实验终止。分析了鲜切苹果的褐变率、失重率及色泽指标。
+2.4.颜色和质量的测定
+采用自动色度计（3nh-nr60cp，中国深圳）对储藏期间苹果表面亮度（L*）、红度（a*）和黄度（b*）进行测量。每个样品在不同位置至少记录了五种颜色值。褐变指数BI是通过以下表达式（1）、（2）予以确定(Mishra et al., 2025)。
+
+其中
+
+在储藏期间，针对每个处理组合的三个重复样本，分别对其重量损失进行了测量。失重率通过以下表达式（3）计算得出(Patil et al., 2024)。
+
+其中，W0为储藏前的初始重量，Wt储藏时间t后的重量。
+2.5膜渗透率和收缩率
+依据Xu等人(Xu et al., 2021)的研究，通过电导率值对新鲜切片苹果样本的膜通透性进行了分析。称取5克苹果置于试管，并加入20mL蒸馏水。试管在25°C保持30分钟，测量初始电导率值为C1。然后将试管置于100°C的水浴中10分钟，冷却至室温，再次测量样品的电导率，记为C2。样品的膜渗透率通过以下表达式计算得出。“每个样品的实验重复进行三次。
+
+采用沙粒置换法对鲜切苹果块样品的收缩率进行测定(Li et al., 2019)。取一定质量的苹果块，置于已知体积的量筒中，加入干燥细沙至完全填充样品间隙并抹平，记录此时的总体积为V0。待样品完成指定处理后，在相同实验条件下重复上述操作，测定样品最终体积Vt。样品收缩率按以下表达式计算得出，每个样品平行测定三次，取平均值作为最终结果。
+
+2.6.扫描电镜
+将苹果切成块状用导电胶带固定在样品台上喷金，然后使用电子扫描显微镜(SU8020,日本)在5kV加速电压下，距离苹果切块8mm，在相同位置以50倍和100倍放大倍率对经不同活化时间的PAW处理后的苹果切块表面结构进行观察。
+2.7.傅里叶变换红外光谱与蛋白质二级结构的测定
+红外光谱学通过150mg溴化钾和1.5mg苹果块（苹果块与溴化钾的质量比为1/100），在缟玛瑙研钵中研磨至小于2微米并充分混合，然后用压片机将粉末压制成透明片。压制透明片被放入FTIR光谱仪（美国Nicolet IS 10）对样品进行扫描，扫描范围为400–4000cm-1，32次扫描，4cm-1分辨率、去除水和二氧化碳干扰、扫描光谱图像的获取。
+蛋白质二级结构的确定：通过扫描光谱图像分析1600–1700cm范围内的酰胺I光谱-1通过基线调整、高斯逆体积描写法、二阶导数以及使用PeakFit软件（美国圣拉斐尔）的曲线拟合，获得了山药的蛋白质二级结构(Fevzioglu et al., 2020)。
+2.8.总多酚（TPC）的测定
+总酚类物质含量（TPC）的测定采用改良版Folin-Ciocalteu法(Zhang et al., 2024)。称取5g苹果块，加入20mL甲醇研磨成匀浆，匀浆在3000×g、4℃的条件下离心20min，分离得到上清液作为待测液。取1mL上清液置于比色管中，先加入5mL蒸馏水与1mLFolin-Ciocalteu试剂，混合均匀后在室温下反应5min；随后添加4mL7.5%碳酸钠溶液，摇匀后置于黑暗环境中静置90min。使用紫外可见分光光度计测定765nm处的吸光度，使用没食子酸的外部校准曲线计算总酚的浓度，进而计算样品中多酚的含量。计算公式如下：
+
+其中C是回归方程中的总酚含量，单位：μg/g；N是稀释因子;Vt是萃取溶液的总体积，单位：mL；Vs是测量中使用的液体量，单位：mL；m是苹果的质量。
+2.9总多糖（TPS）的测定
+苹果多糖含量的测定参考Yue等(Yue et al., 2022)苯酚-硫酸比色法的优化条件并略作调整。称取5 g苹果块，加入20mL蒸馏水研磨成匀浆，匀浆在3000×g、4℃条件下离心20min，分离得到上清液作为待测液。吸取200μL待测液置于试管中，依次加入200μL蒸馏水、100μL苯酚试剂和500μL浓硫酸，充分混匀后于95℃水浴加热20min，冷却至室温后，将全部澄清液转移至1cm比色皿中，使用紫外可见分光光度计测定488nm处的吸光度。以葡萄糖为标准品绘制标准曲线，回归方程为：
+
+其中x为葡萄糖质量，y为吸光度ΔA。根据吸光度ΔA计算样品多糖含量，计算公式如下：
+
+其中W为苹果的质量（g），D为稀释倍数（未稀释时为1）。
+2.10.质构特性
+使用质构分析仪测定苹果样品在不同PAW方法下的质构特性。质构分析仪通过模拟人类口腔的咀嚼动作并对苹果制品进行两次压缩测试，进而得到特征曲线。获得了相关质构参数，如硬度、弹性、咀嚼性、胶着性、内聚性和回复性。这些参数能够更全面地反映食品的质量特性。测试方法对Buergy等(Buergy et al., 2021)进行了修改。选用了P36R圆柱形探头，测试方法为全质构测试。测试类型为下压模式。每组测试重复三次。苹果块表面测定的初始条件为：测试前速度为1.0mm/s，测试速度为1.0mm/s，测试后速度为1.0mm/s，触发类型为位移，触发数值为5.0mm，目标模式为形变，目标数值为30%，间隔时间为5.0s。
+2.11挥发性成分
+采用空间固相微萃取结合气相色谱法（HS-SPME-GC–MS）测定苹果产品中的挥发性成分(Bai et al., 2025)。将5 g苹果样本（样品间质量差不超过3%）放入20mL顶空瓶中，并在50°C温度下培养3 min。样品被放入头空间小瓶进行固相微萃取40分钟，随后在250 ℃下分离后，通过气相色谱质谱（GC–MS）进行分离和鉴定，温度为250 ℃，持续5 min。
+2.12统计分析
+所有实验均重复进行三次，最终数据通过对各组结果求平均值，并以“平均值±标准差”的形式呈现。组间差异采用SPSS软件进行单向方差分析（ANOVA）来确定。平均值之间的差异在显著性水平为0.05的条件下进行判定。所获数据经过归一化处理后，利用Origin软件绘制热图，以分析不同预处理方式与各指标之间的相关性。此外，还对不同指标进行了皮尔逊相关分析，以探究不同指标之间的相关性。
+3.结果与讨论
+3.1等离子体活化水理化性质分析
+图1呈现了等离子体活化时间（0、40、80、120 min）对PAW的pH、氧化还原电位（ORP）、电导率（EC）、亚硝酸盐及过氧化氢含量的影响。pH用于衡量PAW的酸化程度。如图1所示，对照组pH为6.92±0.03，随活化时间延长持续下降，P40、P80、P120组分别降至4.17±0.055、3.38±0.04、2.96±0.036。等离子体活化显著降低了溶液pH，且活化时间越长，酸性越强。Bae等人发现，低温等离子体放电产生的氮氧化物溶解于水中会形成亚硝酸和硝酸，导致PAW的pH值下降(Bae et al., 2024)。Han等研究也表明PAW由于活性物质从等离子体传递到水中，会形成更低的pH值(Han et al., 2023)。
+ORP是表征水溶液氧化能力的关键参数，直接反映氧化剂浓度水平。P0组ORP仅为 11.08±1.109mV，随活化时间延长呈线性上升趋势，P40组、P80组、P120组分别升至 354.80±6.26 mV、454.17±1.83 mV、539.57±3.53 mV。PAW制备过程中，等离子体持续释放羟基自由基、过氧化氢等活性氧物种，这些强氧化性物质的积累是ORP升高的主要原因(Wei et al., 2024)。
+
+图1.等离子体活化水（PAW）特性。不同的字母表示样本均值之间的显著差异（p<0.05）。
+电导率能够反映了溶液中带电离子的浓度与种类，离子浓度越高，导电性越强。P0组电导率（EC）为24.90±1.51 μS/cm，随活化时间延长急剧上升，P40组、P80组、P120组分别达到125.17±2.02 μS/cm、377.10±2.00 μS/cm、1255.33±3.05 μS/cm。在等离子体作用下，大量H⁺、NO₂⁻、NO₃⁻等反应性离子持续生成并溶解于水中，使溶液中带电离子浓度显著提高(Han et al., 2024)。EC的急剧升高直观体现了PAW中活性物质随活化时间的累积效应。
+亚硝酸盐是活性氮物种的标志性产物，而过氧化氢是核心活性氧组分。P0组中亚硝酸盐和过氧化氢均未被检测到，随活化时间延长二者同步积累。等离子体电离空气产生的NO、NO₂等活性氮物种与水结合转化为NO₂⁻，而水分子在高能电子轰击下解离重组生成H₂O₂(Gebremical et al., 2023)。二者的协同累积进一步增强了PAW的氧化性，为其在苹果块储藏中的应用提供了物质基础。
+3.2储藏特性
+
+图2储藏特性。(a)褐变率b.失重率；(c).:收缩率；(d)细胞膜渗透率；不同的字母表示样本均值之间的显著差异（p<0.05）。
+褐变指数（Browning Index，BI）是评价鲜切果蔬变色程度与新鲜度的常用指标(Rana et al., 2019)。从图2a能够看出：随着贮藏天数增加，不同组（P0、P40、P80、P120）的褐变率呈上升趋势。其中，P0组的褐变率上升最快，P120组的褐变率上升最慢，P40组和P80组介于P0组和P120组之间。结果表明PAW处理过的苹果BI值更低，PAW处理会引起苹果内部多酚氧化酶失活(Shrestha et al., 2020)。Perinban等(Perinban et al., 2022)发现了发现经PAW处理的鲜切苹果，在12天冷藏期内褐变指数（BI）显著低于对照组，也得到了类似的颜色保持性。
+鲜切苹果块在储藏过程中失重率增加，而PAW处理组（P40、P80、P120）的失重率均低于对照组，在储藏结束后，对照组最大失重率为0.84%±0.02%，P120最小失重率为0.78%±0.015%。表明PAW处理对抑制鲜切苹果块贮藏期间的失重具有积极效果。
+膜渗透率是评估细胞膜完整性的重要生理参数，其数值升高直接反映出细胞膜结构受损程度加剧，进而加速鲜切苹果的衰老进程(Perinban et al., 2022)。如图2d所示，所有PAW处理组的膜渗透率均显著高于对照组P0，其中P80组增幅最为显著。该渗透性增强现象揭示了PAW中活性氧物种对苹果组织细胞膜所引发的氧化应激损伤。
+由图2c所示随着PAW活化时间的延长，样品收缩率呈持续下降趋势；而膜渗透率则表现为先上升、后小幅下降的非单调变化规律，并在P80时达到峰值。渗透率的适度提升促进了水分迁移，避免了细胞快速失水塌陷；而更长时长的PAW处理则通过细胞壁轻度交联增强了结构稳定性(Li et al., 2020)，两者协同作用，显著提高了苹果组织的抗变形能力，最终在宏观层面体现为收缩率的显著降低。
+3.3傅里叶变换红外光谱(FTIR)
+
+图3.不同PAW处理后苹果块的红外光谱及蛋白质二级结构(a)FTIR；(b)蛋白质二级结构组成比例。
+图3a呈现了苹果在不同PAW处理下4000-400cm⁻¹范围的傅里叶变换红外光谱。在4000-3000cm⁻¹区域出现宽广且强度较高的吸收峰，主要对应苹果中水分、碳水化合物（例如果糖、淀粉）的O-H拉伸振动，以及蛋白质中N-H拉伸振动，峰值集中在3250-3300cm⁻¹附近。3000-2000cm⁻¹区间的吸收峰与苹果中脂质、碳水化合物侧链的CH₂、CH₃基团反对称/对称拉伸振动相关,主要特征峰位于2925cm⁻¹（CH₂反对称拉伸）和2855cm⁻¹（CH₂对称拉伸）附近，2000-1300 cm⁻¹区域是苹果蛋白质酰胺键的主要吸收区间，集中反映蛋白质二级结构（α-螺旋、β-折叠、β-转角、无规卷曲）的变化。1640cm⁻¹附近的酰胺I带（C=O伸缩振动）是蛋白质结构分析的关键峰，该波段是蛋白质结构分析的核心区域，由C=O伸缩振动与N-H面内弯曲振动的机械耦合作用产生。其强度与α-螺旋结构含量正相关。从光谱可见，P80组的酰胺I带吸收强度最高，结合图3b数据，该组α-螺旋占比达到32.68%，为所有处理组中最高，表明80min活化时间能够最大程度地保留蛋白质α-螺旋结构，可能与PAW产生的温和活性氧调控蛋白质分子内氢键稳定性相关1100-900cm⁻¹区间的宽峰源于直链淀粉、支链淀粉的C-O和C-C拉伸振动。整体来看，所有处理组与对照组的FTIR光谱在特征峰位置上表现出高度一致性，未出现明显偏移，表明PAW处理未破坏苹果的核心官能团结构。
+在傅里叶变换红外光谱（FTIR）分析中，1600-1700cm-1区间的酰胺I能带具有极为关键的意义：这一区域的信号主要来源于C=O键的伸缩振动，同时也包含少量C–N键伸缩振动的贡献，而酰胺I带已被多项研究证实是表征蛋白质二级结构的核心指示区域。图b呈现了不同PAW活化时间处理后苹果中蛋白质的二级结构分布，基于酰胺Ⅰ区（1600-1700 cm-1）的光谱解析可得，各二级结构对应的波数区间为：β-折叠（1609-1637 cm-1、1680-1689 cm-1）、无规卷曲（1637-1648 cm-1）、α-螺旋（1651-1664 cm-1）、β-转角（1665-1680 cm-1）。从占比数据可看出，β-折叠与无规卷曲是该苹果蛋白质二级结构的主要组成部分。经PAW处理后，α-螺旋结构含量呈先升后降的趋势，其中P80组α-螺旋占比32.68%显著高于其他组；β-折叠结构含量随处理时间增加整体呈轻微下降；无规卷曲含量在P80组降至最低，而β-转角含量在各组间波动较小。通常α-螺旋与β-折叠属于蛋白质的有序结构，β-转角与无规卷曲属于无序结构。进一步计算有序结构（α-螺旋，β-折叠）的占比可知：Control（P0）组为50.53%、P40组为48.29%、P80组为56.18%、P120组为49.81%，PAW处理对蛋白质结构的调控并非“时间越长效果越好”，而是呈现“先增强后减弱”的时间依赖性，其中P80处理可提升蛋白质的有序结构占比。
+3.4总多酚(TPC)和总多糖（TPS）含量的分析
+
+图4. 不同PAW处理后苹果块的总多酚（TPC）和多糖（TPS）含量。不同的字母表示样本均值之间的显著差异（p<0.05）。
+苹果样品中的总酚含量（TPC）在不同活化时间的活化水处理后呈现出先升高后降低的趋势（图4）。与对照组P0相比，P40、P80和P120处理组的TPC含量均有不同程度的提升，其中P80组的TPC含量最高，约为1.53g/kg，P40组的TPC含量约为1.35g/kg，而P120组的TPC含量约为1.25g/kg，虽高于P0组，但与P40组无显著差异。Zhang等人(Zhang et al., 2021)研究表明TPC的增加可能归因于植物细胞对活化水中活性氧（ROS）的防御机制激活，导致细胞内合成酚类化合物以清除ROS。另一种假设由Lopez-Gamez等人(Lopez-Gamez et al., 2021)研究发现可能是由于活化水处理后样本的细胞通透性提高，导致酚类化合物从细胞中提取的能力增加。此外，随着活化时间的进一步延长（从P80到P120），TPC含量出现下降趋势。这可能是因为较高的活化时间导致活化水中ROS浓度上升，从而降解了苹果中的酚类化合物。
+苹果样品中的多糖含量（TPS）在不同活化时间的活化水处理后呈现出先升高后降低的趋势（图4）。与对照组P0相比，P40组、P80组和P120组的多糖含量均有不同程度的提升，其中P80组的多糖含量最高，达到约50.8g/kg，显著高于对照组。P40组的TPS含量约为49.62g/kg，显著高于P0组，而P120组的TPS含量约为48.44g/kg，虽高于P0组，但与P0组无显著差异。多糖的增加可能归因于活化水处理对苹果细胞壁结构的破坏：活化水中的活性氧等物质可氧化降解细胞壁中的果胶、纤维素等多糖结合组分，促使结合态多糖释放为可溶性多糖，从而提升可提取多糖含量(Kerchev & Breusegem, 2022)。同时，活化水的酸性与氧化性可抑制内源多糖降解酶（如淀粉酶、果胶酶）的活性(Liu et al., 2021)，减少多糖的酶促分解，进一步维持较高的多糖水平。此外，处理后细胞通透性的提升也可能促进多糖的溶出，使得检测到的TPS含量上升。随着活化时间的进一步延长，TPS含量出现下降趋势。Ofoedu等(Ofoedu et al., 2021)研究表明过长的活化时间导致活化水中ROS浓度过度累积，直接攻击多糖的糖苷键，引发大分子多糖的氧化降解，从而使可检测的多糖总量降低。
+综上所述，总多酚与总多糖含量均随PAW活化时间延长呈先升后降趋势，P80组两项指标均显著高于其他处理组，营养保留效果最优；P40组次之，P120组因活性氧过量积累出现降解，效果弱于P80组。
+3.5质构性质
+
+
+图5.不同PAW处理后苹果块的质构特性。（a）变化趋势雷达图；（b）硬度、咀嚼性和胶着性指表柱状图；(c)弹性、内聚性和回复性指标箱线图。不同的字母表示样本均值之间的显著差异（p<0.05）。
+近年来，质构特性分析被广泛应用于食品分析。质构变化是果蔬加工过程中质量劣化的关键因素，因此质构剖面分析（TPA）被用于测量和评估材料与人们感官相关的质构特性，其测量比感官分析更为准确(Nishinari et al., 2019)。为了研究不同活化时间的活化水处理对苹果质构的影响，本研究运用TPA在不同处理条件下穿刺并分析苹果制品，获得了多种物理指标，如苹果的硬度、弹性和咀嚼性。不同活化时间对苹果质构特性的影响显著不同。
+由图5a质构雷达图可知，PAW处理整体提升苹果质构品质，指标随活化时间呈先升后稳趋势。P80组各参数轮廓饱满均衡，硬度、咀嚼性、弹性与回复性均处于较高水平，质构综合表现最优；P120组内聚性与胶着性持续升高，但弹性与回复性略有回落；对照组P0轮廓明显收缩，各项指标显著偏低，果肉软化严重；P40组较对照组小幅改善，但提升幅度有限。
+图5b柱状图显示，硬度、咀嚼性与胶着性均随活化时间延长显著提升。P80组硬度与咀嚼性达到峰值，显著高于P0与P40组，果肉紧实度大幅提高；胶着性呈持续上升趋势，P120组最高，表明PAW可增强果肉内部结构黏合能力，有效抑制贮藏期质地松散。上述变化源于 PAW的非热特性：一方面避免高温导致的细胞破裂与蛋白质降解，维持细胞结构完整性(Sharma et al., 2025)；另一方面通过活性氧氮物种（RONS）促进细胞壁多糖轻度交联，使细胞排列更致密，从而提升硬度与咀嚼性(Cong et al., 2022)。
+图5c箱线图表明，弹性、内聚性与回复性组间差异显著。弹性在P80与P120组显著升高，两组无显著差异，果肉形变恢复能力增强；内聚性随活化时间稳步上升，P120组数据分布集中，内部结合力最优；回复性在P80组表现最佳，数据离散度低，质构稳定性强，P120组略有下降。
+PAW通过非热作用保护细胞结构，促进细胞壁多糖交联，从而改善质构。活化时间过长会导致活性物质过量，产生轻微氧化损伤，质构提升效应减弱。综合表明，80min活化的PAW处理可最优维持苹果硬度、弹性与咀嚼性，有效延缓贮藏期质地劣变。
+3.6挥发性成分
+
+图6.不同PAW处理对苹果块的挥发性及香味化合物的影响分析。（a）挥发性化合物种类。（b）挥发性化合物含量；（c）指纹图谱。
+挥发性成分是决定鲜切苹果风味品质的核心因素，本研究采用HS-SPME-GC–MS技术分析不同活化时间PAW处理对苹果挥发性物质组成、含量的影响，结果显示各组挥发性成分存在显著差异。
+实验从四组样品中总计鉴定出醛类、烃类、酮类、醇类等8大类挥发性物质，不同PAW活化时间下，化合物种类与含量呈现明显波动，且活化处理会引致原有物质消失、新物质生成，最终形成不同风味特征(S. Yang et al., 2021)。苹果挥发性物质的种类和浓度，与果实原始营养物质及PAW保鲜方式高度相关，储藏过程中的脂质氧化、酶促反应等，是其组成变化的核心原因(X. Wu et al., 2022)。
+各类成分中，醛类为所有组别中种类最多、含量占比最高的类别，占比近40%，是鲜切苹果块风味的核心贡献物质，由脂肪酸和磷脂分解形成，气味阈值低，壬醛、反-2-己烯醛等特征成分构建了苹果基础香气(Perinban, 2022; X. Wu et al., 2022)。其中P80组醛类种类最丰富，特征性醛类含量也处于较高水平。烃类含量占比不足10%，对风味影响较弱，P0组、P40组和P120组烃类种类较多，P80组显著减少，让该组风味更聚焦于醛类核心物质。
+酮类为次要风味贡献者，整体占比较低，P40组和P80组酮类种类多于其他组别，这类物质多具奶味和果香味，能丰富苹果风味层次(Guo et al., 2020)。醇类是含量占比第二高的成分，约10%，以甲醇为主要成分，虽占比偏高但气味阈值高，对风味实际贡献小，且随活化时间延长种类呈增多趋势，P120组种类最多，该变化仅体现为物质组成层面的改变。酯类与呋喃类种类和含量整体较少，各组差异平缓，但酯类是果香、花香主要贡献者(Mu et al., 2023)，呋喃类可补充果香，对苹果风味有重要辅助作用。
+不同处理组整体风味特征差异显著：P0组醛类含量下降、醇类过度氧化，风味偏淡且有异味；P40组风味较对照组有所改善；P80组醛类种类丰富、特征醛类含量高，醇酮比例协调，整体风味最接近新鲜苹果块；P120组部分醇类过度氧化为酮类，果香味减弱并出现轻微杂味。
+综上，PAW处理可通过抑制果实内源氧化酶活性改善苹果风味劣变问题，且效应与活化时间密切相关，80min为最优活化时间，活化时间过短抑制作用不足，过长则会引发非酶促氧化，破坏风味平衡。
+
+图7.不同PAW处理后苹果块的多变量分析（a）PCA；（b）OPLS-DA；（c）对模型的交叉验证。
+运用主成分分析（PCA）方法对经活化水保鲜处理后的苹果特征风味物质展开分析，结果表明，PC1与PC2的累计贡献率达到67%，此值高于60%的总累计贡献率，这意味着这两个主成分能够有效表征不同活化水保鲜处理条件下苹果的风味差异。依据图所示进行分析：同一处理组的样品在图中彼此紧密聚集，这体现了组内风味特征具有高度一致性。其中，P0活化水处理组的样品主要分布于第三象限，P40活化水处理组和P80活化水处理组的样品均集中在第一象限，而P120活化水处理组的样品则集中分布于第四象限。不同象限的样品相互之间距离较远，这一结果说明主成分分析能够有效区分不同活化水保鲜处理方式对苹果风味的影响，各组间的风味差异具有显著的辨识度。
+OPLS-DA模型是一种判别分析的监督统计方法，可用于预测苹果的气味特征变化趋势。模型中自变量（Rₓ²）和因变量（Rγ2）的拟合指数是评估模型的重要指标。当R2和Rγ2接近1时，表明模型拟合良好(Zuo et al., 2026)。交叉验证用于验证PLS-DA模型的可靠性和稳定性，并避免过拟合。图7c显示了模型的交叉验证结果。经过200次置换后，Q2回归线与纵轴的交点小于0，表明无过拟合，模型有效。交叉验证结果展示模型具有良好的稳定性和预测能力，能够准确反映不同预处理方法与大蒜挥发性成分之间的关系，为后续对挥发性成分的筛选提供了可靠依据。
+3.7电子扫描显微镜(SEM)分析
+采用扫描电镜观察不同活化时间PAW处理对鲜切苹果块储藏7天后细胞微观结构的影响，结果如图所示。对照组P0与PAW处理组P40、P80、P120在细胞形态、细胞壁完整性及组织排列方面存在显著差异，直观反映了PAW对鲜切苹果细胞结构的保护效应。
+对照组细胞严重褶皱，这是无保护条件下，过程中失水、酶促褐变及细胞膜破损导致的结构剧烈劣变。这与Yang等(H. Yang et al., 2021)研究中观察到的鲜切苹果块在储存过程中细胞壁和细胞内网络破坏的现象一致。P40组的细胞结构较对照组有所改善，但仍存在轻度皱缩与局部破损，排列较为松散。这归因于短时间活化产生的RONS浓度较低，对细胞结构的保护作用有限。P80组微观结构最优，细胞饱满完整，细胞壁光滑连续，排列紧密，组织结构致密且接近新鲜状态。适中浓度的RONS通过抑制细胞壁降解酶活性、交联多糖组分，增强了结构稳定性，有效维持了细胞完整性。这与SellamPerinban等人(Perinban, 2022)发现了适中浓度RONS能维持鲜切果蔬细胞完整性，活化时间过长导致RONS浓度过高，会造成细胞氧化损伤、削弱保护效果。P120细胞结构整体完整，但略逊于P80组，表现为细胞壁粗糙、轻微褶皱，呈现轻微氧化损伤。
+
+图7.不同PAW处理后组苹果块的扫描电子显微镜（SEM）图。
+SEM结果表明，80min为PAW处理鲜切苹果块的最优活化时间，可有效保护细胞微观结构，延缓贮藏期间的品质劣变；活化时间过短保护不足，过长则因RONS过量产生轻微损伤。进一步验证了PAW保鲜效果的时间依赖性。与Sreelakshmi等(Sreelakshmi et al., 2024)关于冷等离子体处理对苹果品质和货架期影响的研究结果：适宜的处理时长可有效维持苹果细胞结构与贮藏品质，处理不当则会削弱保鲜效果甚至对果实造成负面损伤相呼应。
+3.8统计分析
+
+图8. 相关性分析（a）Pearson相关性分析热图。（b）质构特性和挥发性成分的相关性分析热图。
+通过分析图8a和图8b发现储藏特性指标间关联显著：褐变指数与收缩率呈显著正相关，反映褐变加剧与组织收缩同步，均由贮藏期细胞结构破损、水分流失的双重劣变引发；失重率与膜渗透率呈一定正相关，说明细胞膜完整性受损会加速水分外渗，而PAW可通过调控膜渗透率缓解该问题。营养指标与结构、质构指标关联性突出，总多酚、总多糖与膜渗透率显著正相关，因适度的膜通透性提升促进结合态营养成分溶出，且PAW抑制相关降解酶活性，减少了营养成分的酶促分解；二者还与硬度、咀嚼性正相关，表明营养保留利于维持细胞结构完整，进而保障质构特性。各质构指标间相关性显著，硬度与咀嚼性、黏附性极显著正相关，内聚性与回复性正相关，体现苹果块抗压缩能力越强，咀嚼性越好，内部结构结合力越高则形变恢复能力越强；而褐变指数与内聚性、回复性负相关，说明褐变会破坏内部结构结合力，造成质构劣变。挥发性成分与理化指标也存在关联，核心风味物质醛类与总多酚正相关、与褐变指数负相关，多酚保留可抑制氧化与酶促反应，减少醛类降解以维持风味稳定；醇、酮类比例与膜渗透率呈一定正相关，适度膜通透性为风味代谢提供基础，活化时间过长则会致醇类过度氧化为酮类，破坏风味平衡。此外，各PAW处理组指标聚类特征明显，P80组在营养保留、质构维持、风味稳定上呈现协同优化效应，与其细胞结构完整、酶活性受抑、氧化程度适中的理化特征高度契合。这些结果为探究PAW作用下储藏苹果块品质演变机制提供了相关依据。
+结论
+本研究评估了活化时间分别为0、40、80和120分钟的等离子体活化水对4℃储藏7天的鲜切苹果块的储藏品质、营养成分及微观结构的影响，并确定了最佳PAW制备参数及其保鲜机理。结果表明，PAW处理显著缓解了鲜切苹果块的褐变与失重现象，其中80分钟活化PAW达到最佳保鲜效果：P80最大程度保留了总多酚与多糖含量，改善了质构特性（硬度、咀嚼性、粘聚性），维持了细胞壁光滑连续的完整微观结构，通过调控挥发性风味物质组成保留天然风味特征，并提高了蛋白质有序二级结构比例而未损伤组织核心官能团。PAW的保鲜机理基于其理化特性（pH降低、氧化还原电位升高及活性氧氮物种积累）的协同作用：RONS通过抑制褐变相关酶活性与微生物繁殖、交联细胞壁多糖增强结构稳定性、适度调节细胞膜通透性避免水分快速流失来实现保鲜。此外，PAW处理过程无化学添加剂添加且未检出有害残留，确保了产品食品安全性。本研究通过界定PAW活化时间效应、确认80min为鲜切苹果最佳保鲜参数，为鲜切果蔬储藏提供了创新技术方案。
+参考文献
+
+Bae, J. H., Lee, H., Huh, S.-C., & Park, S. (2024). Nitric and Nitrous Acid Formation in Plasma-Treated Water: Decisive Role of Nitrogen Oxides (Nox=1–3). Chemosphere, 364, 143105, Article Article. https://doi.org/10.1016/j.chemosphere.2024.143105 
+Bai, W., Guan, P., Liu, J., Lian, J., Song, Z., Chen, H., Xing, R., Lu, J., & Ding, C. (2025). Effects of ultrasound-assisted plasma-activated water pretreatment combined with electrohydrodynamics on drying characteristics, active ingredients and volatile components of yam (Dioscorea opposita). Ultrasonics Sonochemistry, 112, 107192, Article Article. https://doi.org/https://doi.org/10.1016/j.ultsonch.2024.107192 
+Buergy, A., Rolland-Sabate, A., Leca, A., Falourd, X., Foucat, L., & Renard, C. M. G. C. (2021). Pectin Degradation Accounts for Apple Tissue Fragmentation During Thermomechanical-Mediated Puree Production. Food hydrocolloids, 120, 106885, Article Article. https://doi.org/10.1016/j.foodhyd.2021.106885 
+Cong, K.-P., Li, T.-T., Wu, C.-E., Zeng, K.-F., Zhang, J.-H., Fan, G.-J., Pan, Y., Wang, J.-H., & Suo, A.-D. (2022). Effects of plasma-activated water on overall quality of fresh goji berries during storage. Scientia Horticulturae, 293, 110650. https://doi.org/https://doi.org/10.1016/j.scienta.2021.110650 
+Cozzolino, R., Palumbo, M., Cefola, M., Capotorto, I., Linsalata, V., Forte, G., Petriccione, M., De Giulio, B., & Pace, B. (2022). Biochemical characterization of apple slices dried using low temperature and stored in modified atmosphere packaging. Journal of Food Composition and Analysis, 112, 104694, Article Article. https://doi.org/https://doi.org/10.1016/j.jfca.2022.104694 
+Fevzioglu, M., Ozturk, O. K., Hamaker, B. R., & Campanella, O. H. (2020). Quantitative approach to study secondary structure of proteins by FT-IR spectroscopy, using a model wheat gluten system. International Journal of Biological Macromolecules, 164, 2753-2760, Article Article. https://doi.org/https://doi.org/10.1016/j.ijbiomac.2020.07.299 
+Gebremical, G. G., Tappi, S., Laurita, R., Capelli, F., Drudi, F., Rocculi, P., Cevoli, C., & Romani, S. (2023). Effects of plasma activated water (PAW) on rheological, thermal, hydration and pasting properties of normal maize, waxy maize and potato starches. Food hydrocolloids, 144, 109006. https://doi.org/https://doi.org/10.1016/j.foodhyd.2023.109006 
+Guo, J., Yue, T., Yuan, Y., Sun, N., & Liu, P. (2020). Characterization of volatile and sensory profiles of apple juices to trace fruit origins and investigation of the relationship between the aroma properties and volatile constituents. LWT, 124, 109203. https://doi.org/https://doi.org/10.1016/j.lwt.2020.109203 
+Han, J.-Y., Min, S. C., Lee, H. S., Eom, S., Ryu, S., Cho, S., & Kang, D.-H. (2024). Pilot-scale plasma activated water treatment for decontaminating romaine lettuce and steamed rice cakes. LWT, 200, 116176. https://doi.org/https://doi.org/10.1016/j.lwt.2024.116176 
+Han, Q.-Y., Wen, X., Gao, J.-Y., Zhong, C.-S., & Ni, Y.-Y. (2023). Application of plasma-activated water in the food industry: A review of recent research developments. Food Chemistry, 405, 134797. https://doi.org/https://doi.org/10.1016/j.foodchem.2022.134797 
+Hong, J., Zhang, T., Shen, X., Zhai, Y., Bai, Y., & Hong, J. (2022). Water, energy, and carbon integrated footprint analysis from the environmental-economic perspective for apple production in China. Journal of Cleaner Production, 368, 133184. https://doi.org/https://doi.org/10.1016/j.jclepro.2022.133184 
+Hosseini, H., & Jafari, S. M. (2020). Introducing nano/microencapsulated bioactive ingredients for extending the shelf-life of food products. Advances in Colloid and Interface Science, 282, 102210. https://doi.org/https://doi.org/10.1016/j.cis.2020.102210 
+Kerchev, P., & Breusegem, F. V. (2022). Improving Oxidative Stress Resilience in Plants. Plant Journal, 109(2), 359-372. https://doi.org/10.1111/tpj.15493 
+Kim, A.-N., Lee, K.-Y., Rahman, M. S., Kim, H.-J., Kerr, W. L., & Choi, S.-G. (2021). Thermal treatment of apple puree under oxygen-free condition: Effect on phenolic compounds, ascorbic acid, antioxidant activities, color, and enzyme activities. Food Bioscience, 39, 100802. https://doi.org/https://doi.org/10.1016/j.fbio.2020.100802 
+Li, B. F., Song, Z. Q., Zhang, M. J., Ma, Q. J., Hu, W. H., Ding, C. J., & Chen, H. (2025). Study on the damage and variation of Agropyron mongolicum induced by the combined action of discharge plasma and plasma-activated water. Plant Physiology and Biochemistry, 220, 109486. https://doi.org/10.1016/j.plaphy.2025.109486 
+Li, Q., Xu, R., Fang, Q., Yuan, Y., Cao, J., & Jiang, W. (2020). Analyses of Microstructure and Cell Wall Polysaccharides of Flesh Tissues Provide Insights into Cultivar Difference in Mealy Patterns Developed in Apple Fruit. Food Chemistry, 321, 126707. https://doi.org/10.1016/j.foodchem.2020.126707 
+Li, X., Bi, J., Chen, Q., Jin, X., Wu, X., & Zhou, M. (2019). Texture improvement and deformation inhibition of hot air-dried apple cubes via osmotic pretreatment coupled with instant control pressure drop (DIC). LWT, 101, 351-359. https://doi.org/https://doi.org/10.1016/j.lwt.2018.11.035 
+Liu, X., Renard, C. M. G. C., Rolland-Sabate, A., Bureau, S., & Bourvellec, C. L. (2021). Modification of Apple, Beet and Kiwifruit Cell Walls by Boiling in Acid Conditions: Common and Specific Responses. Food hydrocolloids, 112, 106266. https://doi.org/10.1016/j.foodhyd.2020.106266 
+Lopez-Gamez, G., Elez-Martinez, P., Quiles-Chulia, A., Martin-Belloso, O., Hernando-Hernando, I., & Soliva-Fortuny, R. (2021). Effect of Pulsed Electric Fields on Carotenoid and Phenolic Bioaccessibility and Their Relationship with Carrot Structure. Food & function, 12(6), 2772-2783. https://doi.org/10.1039/d0fo03035j 
+Mishra, R., Pandey, S., Jangra, S., Mishra, A., Chhabra, M., & Prakash, R. (2025). Effective microbial control, enhancing antioxidant activity and pesticide removal in fresh cut apples with plasma activated water. Postharvest Biology and Technology, 228, 113660. https://doi.org/https://doi.org/10.1016/j.postharvbio.2025.113660 
+Mu, Y., Zeng, C., Qiu, R., Yang, J., Zhang, H., Song, J., Yuan, J., Sun, J., & Kang, S. (2023). Optimization of the Fermentation Conditions of Huaniu Apple Cider and Quantification of Volatile Compounds Using HS-SPME-GC/MS. Metabolites, 13(9). https://doi.org/10.3390/metabo13090998 
+Nishinari, K., Fang, Y., & Rosenthal, A. (2019). Human oral processing and texture profile analysis parameters: Bridging the gap between the sensory evaluation and the instrumental measurements. J Texture Stud, 50(5), 369-380. https://doi.org/10.1111/jtxs.12404 
+Ofoedu, C. E., You, L., Osuji, C. M., Iwouno, J. O., Kabuo, N. O., Ojukwu, M., Agunwah, I. M., Chacha, J. S., Muobike, O. P., Agunbiade, A. O., Sardo, G., Bono, G., Okpala, C. O. R., & Korzeniowska, M. (2021). Hydrogen Peroxide Effects on Natural-Sourced Polysacchrides: Free Radical Formation/Production, Degradation Process, and Reaction Mechanism—A Critical Synopsis. Foods, 10(4), 699. https://www.mdpi.com/2304-8158/10/4/699 
+Oyenihi, A. B., Belay, Z. A., Mditshwa, A., & Caleb, O. J. (2022). “An Apple a Day Keeps the Doctor Away”: the Potentials of Apple Bioactive Constituents for Chronic Disease Prevention. Journal of Food Science, 87(6), 2291-2309. https://doi.org/10.1111/1750-3841.16155 
+Patil, M., Sharma, S., Sridhar, K., Anurag, R. K., Grover, K., Dharni, K., Mahajan, S., & Sharma, M. (2024). Effect of postharvest treatments and storage temperature on the physiological, nutritional, and shelf-life of broccoli (Brassica oleracea) microgreens. Scientia Horticulturae, 327, 112805. https://doi.org/https://doi.org/10.1016/j.scienta.2023.112805 
+Perinban, S. (2022). Influence of Plasma Activated Water Treatment on Enzyme Activity and Quality of Fresh-Cut Apples. Food Chemistry, 393, 133421-133421. https://doi.org/10.1016/j.foodchem.2022.133421 
+Perinban, S., Orsat, V., & Raghavan, V. (2022). Influence of plasma activated water treatment on enzyme activity and quality of fresh-cut apples. Food Chemistry, 393, 133421. https://doi.org/https://doi.org/10.1016/j.foodchem.2022.133421 
+Rana, S. S., Pradhan, R. C., & Mishra, S. (2019). Image analysis to quantify the browning in fresh cut tender jackfruit slices. Food Chemistry, 278, 185-189. https://doi.org/https://doi.org/10.1016/j.foodchem.2018.11.032 
+Sharma, R., Nath, P. C., Rustagi, S., Sharma, M., Inbaraj, B. S., Dikkala, P. K., Nayak, P. K., & Sridhar, K. (2025). Cold Plasma—A Sustainable Energy-Efficient Low-Carbon Food Processing Technology: Physicochemical Characteristics, Microbial Inactivation, and Industrial Applications. International Journal of Food Science, 2025(1), 4166141. https://doi.org/https://doi.org/10.1155/ijfo/4166141 
+Shrestha, L., Kulig, B., Moscetti, R., Massantini, R., Pawelzik, E., Hensel, O., & Sturm, B. (2020). Optimisation of Physical and Chemical Treatments to Control Browning Development and Enzymatic Activity on Fresh-cut Apple Slices. Foods (Basel, Switzerland), 9(1), 76. https://doi.org/10.3390/foods9010076 
+Song, C., Wang, J., Wu, L., Liu, J., Liu, G., Gong, D., Zhang, W., Wei, J., & Zhang, Z. (2025). Quality and physiological changes in fresh-cut mango fruit as affected by cold plasma-activated water. Postharvest Biology and Technology, 225, 113524. https://doi.org/https://doi.org/10.1016/j.postharvbio.2025.113524 
+Sreelakshmi, V. P., Vendan, S. E., & Negi, P. S. (2024). The Effect of Cold Plasma Treatment on Quality Attributes and Shelf Life of Apples. Postharvest Biology and Technology, 214, 112975. https://doi.org/10.1016/j.postharvbio.2024.112975 
+Wei, Q., Yuan, Y., Gu, H., Raghavan, V., Zhang, J., & Wang, J. (2024). Comparison of reactive species in plasma activated water from two devices and their preservation efficacy on noodles during storage. Food Control, 160, 110349. https://doi.org/https://doi.org/10.1016/j.foodcont.2024.110349 
+Wu, L., Zhang, C., Long, Y., Chen, Q., Zhang, W., & Liu, G. (2022). Food additives: From functions to analytical methods. Critical Reviews in Food Science and Nutrition, 62(30), 8497-8517. https://doi.org/10.1080/10408398.2021.1929823 
+Wu, X., Bi, J., & Fauconnier, M.-L. (2022). Characteristic Volatiles and Cultivar Classification in 35 Apple Varieties: A Case Study of Two Harvest Years. Foods (Basel, Switzerland), 11(5), 690. https://doi.org/10.3390/foods11050690 
+Xu, D., Gu, S., Zhou, F., Hu, W., Feng, K., Chen, C., & Jiang, A. (2021). Mechanism underlying sodium isoascorbate inhibition of browning of fresh-cut mushroom (Agaricus bisporus). Postharvest Biology and Technology, 173, 111357. https://doi.org/https://doi.org/10.1016/j.postharvbio.2020.111357 
+Yang, H., Cheng, S., Lin, R., Wang, S., Wang, H., Wang, H., & Tan, M. (2021). Author Response for "investigation on Moisture Migration, Microstructure and Quality Changes of Fresh‐cut Apple During Storage". International Journal of Food Science and Technology, 56(1), 293–301. https://doi.org/10.1111/ijfs.14631 
+Yang, S., Hao, N., Meng, Z., Li, Y., & Zhao, Z. (2021). Identification, Comparison and Classification of Volatile Compounds in Peels of 40 Apple Cultivars by HS–SPME with GC–MS. Foods (Basel, Switzerland), 10(5), 1051. https://doi.org/10.3390/foods10051051 
+Yu, H., Neal, J. A., & Sirsat, S. A. (2018). Consumers' food safety risk perceptions and willingness to pay for fresh-cut produce with lower risk of foodborne illness. Food Control, 86, 83-89. https://doi.org/https://doi.org/10.1016/j.foodcont.2017.11.014 
+Yue, F., Zhang, J., Xu, J., Niu, T., Lu, X., & Liu, M. (2022). Effects of Monosaccharide Composition on Quantitative Analysis of Total Sugar Content by Phenol-Sulfuric Acid Method. Frontiers in nutrition, 9, 963318. https://doi.org/10.3389/fnut.2022.963318 
+Zhang, T., He, J., Xu, M., Shi, W., & Jiang, H. (2025). Mechanism of plasma-activated water on the regulation of storage quality of fresh-cut carrots and activation of its antioxidant defence system. Food Chemistry, 484, 144429. https://doi.org/https://doi.org/10.1016/j.foodchem.2025.144429 
+Zhang, W., Jiang, H., Cao, J., & Jiang, W. (2021). UV-C treatment controls brown rot in postharvest nectarine by regulating ROS metabolism and anthocyanin synthesis. Postharvest Biology and Technology, 180, 111613. https://doi.org/https://doi.org/10.1016/j.postharvbio.2021.111613 
+Zhang, X., Wang, Y., Nian, R., Li, Q., Zhu, D., & Cao, X. (2024). Effects of ultrasonic pretreatment on drying characteristics and water migration characteristics of freeze-dried strawberry. Food Chemistry, 450, 139287. https://doi.org/https://doi.org/10.1016/j.foodchem.2024.139287 
+Zuo, W., Ding, C., Lu, J., Che, C., Song, Z., & Qin, C. (2026). Study on the effects of media-regulated ultrasonic pretreatment combined with electrohydrodynamic drying on the drying kinetics, active components, proteomic characteristics and volatile components of garlic. Food Chemistry: X, 34, 103660. https://doi.org/https://doi.org/10.1016/j.fochx.2026.103660 
+

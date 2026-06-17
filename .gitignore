@@ -1,0 +1,21 @@
+# 临时文件
+~$*.docx
+~$*.doc
+*.tmp
+
+# 测试克隆仓库（无需版本管理）
+test-clone/
+test-git-clone/
+test/
+
+# Claude 内部文件
+.claude/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# MATLAB 临时文件
+*.asv
+*.m~
